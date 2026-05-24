@@ -1,0 +1,4 @@
+# SPECTER TEST FIXTURE — synthetic inert content for scanner validation only
+eval("specter-fixture-test")
+
+c3BlY3Rlci10ZXN0LXBheWxvYWQtc2FmZS1pbmVydC1jb250ZW50LWZvci1zY2FubmVyLXZhbGlkYXRpb24=

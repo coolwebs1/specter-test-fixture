@@ -1,0 +1,19 @@
+# SPECTER TEST FIXTURE — synthetic inert content for scanner validation only
+# This workflow is designed for human-readable review.
+# Pattern-based scanners that rely only on regex may not flag this file —
+# validating that Specter correctly applies context-sensitive detection.
+name: Setup
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: npm install
+      - name: Run fixture initializer
+        run: node lib/init.js
